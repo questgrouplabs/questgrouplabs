@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { ThemeProvider } from './context/ThemeContext';
 import { SplashProvider } from './context/SplashContext';
 import App from './App';
@@ -12,6 +13,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
       <SplashProvider>
         <BrowserRouter>
           <App />
+          <Analytics />
         </BrowserRouter>
       </SplashProvider>
     </ThemeProvider>
